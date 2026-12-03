@@ -10,8 +10,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 411531942 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies how each unit of the item is measured.</source>
-          <target state="translated">Specifica come ogni unità dell'articolo è misurata.</target>
+          <source>Specifies the base unit of measure of the component. The quantities with (Base) in the name, the inventories and the reserved quantities are expressed in this unit.</source>
+          <target state="translated">Specifica l'unità di misura base del componente. Le quantità con (base) nel nome, le giacenze e le quantità impegnate sono espresse in questa unità.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Base Unit of Measure - Property ToolTip</note>
         </trans-unit>
@@ -20,6 +20,30 @@
           <target state="translated">Unità di misura base</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Base Unit of Measure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 1155301801 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how the quantity of the component is calculated. If it is Fixed Quantity, the quantity does not depend on the quantity to produce and is consumed entirely with the first output: the operation is feasible only if the whole remaining quantity of the component is available, otherwise nothing can be produced.</source>
+          <target state="translated">Specifica come viene calcolata la quantità del componente. Se è Quantità fissa, la quantità non dipende dalla quantità da produrre e viene consumata tutta con il primo output: l'operazione è fattibile solo se è disponibile tutta la quantità rimanente del componente, altrimenti non si può produrre nulla.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Calculation Formula - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 1155301801 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calculation Formula</source>
+          <target state="translated">Formula di calcolo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Calculation Formula - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2845677074 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the order in which the production order line of the component was processed in the feasibility calculation. Lines with a lower value reserve the component inventory first.</source>
+          <target state="translated">Specifica l'ordine in cui la riga dell'ordine di produzione del componente è stata elaborata nel calcolo della fattibilità. Le righe con valore minore impegnano per prime la giacenza del componente.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Calculation Sequence - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2845677074 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calculation Sequence</source>
+          <target state="translated">Sequenza di calcolo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Calculation Sequence - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 397210659 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies a description of the item on the line.</source>
@@ -34,8 +58,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Component Description - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 2350236975 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the expected inbound quantity for the component in the production order. Includes the total from purchase, production, and assembly orders for the component.</source>
-          <target state="translated">Specifica la quantità in entrata prevista per il componente nell'ordine di produzione. Include il totale degli ordini di acquisto, produzione e assemblaggio per il componente.</target>
+          <source>Specifies the expected inbound quantity for the component in the internal location. Includes the outstanding quantity of purchase orders, firm planned and released production orders, and assembly orders for the component. Simulated and planned production orders are not included.</source>
+          <target state="translated">Specifica la quantità in entrata prevista per il componente nell'ubicazione interna. Comprende la quantità inevasa degli ordini di acquisto, degli ordini di produzione confermati e rilasciati e degli ordini di assemblaggio del componente. Gli ordini di produzione simulati e pianificati non sono compresi.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Expected Inbound Qty. (Base) - Property ToolTip</note>
         </trans-unit>
@@ -57,9 +81,21 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Expected Qty. (Base) - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 1639563783 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity of the component expected to be consumed during the production of the quantity on this line, in the unit of measure of the production order component line.</source>
+          <target state="translated">Specifica la quantità del componente che si prevede di consumare per produrre la quantità della riga, nell'unità di misura della riga componente dell'ordine di produzione.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Expected Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 1639563783 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Expected Quantity</source>
+          <target state="translated">Quantità prevista</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Expected Quantity - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1602216982 - Field 2328298380 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies how much external inventory of the component is already reserved by other production orders with a due date earlier than the current order.</source>
-          <target state="translated">Specifica quanta giacenza esterna del componente è già impegnata da altri ordini di produzione con data di scadenza precedente a quella dell'ordine corrente.</target>
+          <source>Specifies how much external inventory of the component, at the subcontracting location of the line, is already reserved by the production order lines processed before this line in the feasibility calculation (lower Calculation Sequence), including the previous lines of the same component in the same production order line. The drill-down shows the component lines that reserve the inventory: the quantities shown are those of the production orders, not the reserved quantities, so their total can differ from this field.</source>
+          <target state="translated">Specifica quanta giacenza esterna del componente, nell'ubicazione del terzista della riga, è già impegnata dalle righe degli ordini di produzione elaborate prima di questa nel calcolo della fattibilità (Sequenza di calcolo minore), comprese le righe precedenti dello stesso componente nella stessa riga dell'ordine di produzione. Il drill-down mostra le righe componente che impegnano la giacenza: le quantità mostrate sono quelle degli ordini di produzione, non le quantità impegnate, quindi il loro totale può essere diverso da questo campo.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Ext. Qty. Already Used (Base) - Property ToolTip</note>
         </trans-unit>
@@ -70,8 +106,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Ext. Qty. Already Used (Base) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 299121176 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies how much external inventory of the component will be reserved to the production order.</source>
-          <target state="translated">Specifica quanta giacenza esterna del componente sarà impegnata per l'ordine di produzione.</target>
+          <source>Specifies how much external inventory of the component, physically at the subcontracting location, is reserved to the production order. Material in transfer orders not yet received is not included (see Reserved from Transfers). The material still to be shipped in transfer orders from the subcontractor, to any destination, is not reserved even if it is still physically there, because it is already destined to another location (see the Outbound Transfers from Subcontractor action).</source>
+          <target state="translated">Specifica quanta giacenza esterna del componente, fisicamente presente nell'ubicazione del terzista, è impegnata per l'ordine di produzione. Non comprende la merce negli ordini di trasferimento non ancora ricevuta (vedere Qtà. impegnata da trasferimenti). La merce ancora da spedire negli ordini di trasferimento in uscita dal terzista, verso qualsiasi destinazione, non viene impegnata anche se è ancora fisicamente presente, perché è già destinata a un'altra ubicazione (vedere l'azione Trasferimenti in uscita dal terzista).</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Ext. Reserved Quantity (Base) - Property ToolTip</note>
         </trans-unit>
@@ -82,8 +118,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Ext. Reserved Quantity (Base) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 2645076049 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the available external inventory of the component.</source>
-          <target state="translated">Specifica la giacenza esterna disponibile per il componente.</target>
+          <source>Specifies the physical inventory of the component at the subcontracting location. It does not include the quantities in transfer orders not yet received (see Qty. in Transfer Order and Qty. in Transit). It is calculated only for external operations whose subcontractor has a subcontracting location.</source>
+          <target state="translated">Specifica la giacenza fisica del componente nell'ubicazione del terzista. Non comprende le quantità negli ordini di trasferimento non ancora ricevute (vedere Qtà. in ordine di trasferimento e Qtà. in transito). Viene calcolata solo per le operazioni esterne il cui terzista ha un'ubicazione di conto lavoro.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field External Inventory - Property ToolTip</note>
         </trans-unit>
@@ -94,8 +130,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field External Inventory - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 1180847764 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the external location where the component inventory is available at the subcontractor.</source>
-          <target state="translated">Specifica l'ubicazione esterna in cui è disponibile la giacenza del componente presso il terzista.</target>
+          <source>Specifies the external location where the component inventory is available at the subcontractor. It is the subcontracting location of the vendor linked to the subcontractor work center. If the operation is external and this field is blank, the vendor has no subcontracting location: the external inventory is not calculated and no transfer can be proposed.</source>
+          <target state="translated">Specifica l'ubicazione esterna in cui è disponibile la giacenza del componente presso il terzista. È l'ubicazione di conto lavoro del fornitore collegato al centro di lavoro del terzista. Se l'operazione è esterna e il campo è vuoto, il fornitore non ha un'ubicazione di conto lavoro: la giacenza esterna non viene calcolata e non può essere proposto alcun trasferimento.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field External Location - Property ToolTip</note>
         </trans-unit>
@@ -105,9 +141,21 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field External Location - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2326503022 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the internal line number of the line to which the component belongs. It is not the production order line number, which is in the Prod. Order Line No. field.</source>
+          <target state="translated">Specifica il numero di riga interno della riga a cui appartiene il componente. Non è il numero di riga dell'ordine di produzione, che si trova nel campo Nr. riga ordine produzione.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Feasibility Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2326503022 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Feasibility Line No.</source>
+          <target state="translated">Nr. riga fattibilità</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Feasibility Line No. - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1602216982 - Field 2081809627 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the total inventory of the component, including internal, external, and transfer order quantities.</source>
-          <target state="translated">Specifica la giacenza totale del componente, ovvero la somma della giacenza interna ed esterna e la quantità presente negli ordini di trasferimento.</target>
+          <source>Specifies the inventory of the component that can be used now: the physical internal inventory of the internal location plus the physical external inventory of the subcontractor of the operation. It does not include the quantities in transfer orders and in transit.</source>
+          <target state="translated">Specifica la giacenza del componente utilizzabile adesso: la giacenza interna fisica dell'ubicazione interna più la giacenza esterna fisica del terzista dell'operazione. Non comprende le quantità negli ordini di trasferimento e in transito.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Global Inventory - Property ToolTip</note>
         </trans-unit>
@@ -118,8 +166,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Global Inventory - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 3569242854 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies how much internal inventory of the component is already reserved by other production orders with a due date earlier than the current order.</source>
-          <target state="translated">Specifica quanta giacenza interna del componente è già impegnata da altri ordini di produzione con data di scadenza precedente a quella dell'ordine corrente.</target>
+          <source>Specifies how much internal inventory of the component, at the internal location of the line, is already reserved by the production order lines processed before this line in the feasibility calculation (lower Calculation Sequence), including the previous lines of the same component in the same production order line. The drill-down shows the component lines that reserve the inventory: the quantities shown are those of the production orders, not the reserved quantities, so their total can differ from this field.</source>
+          <target state="translated">Specifica quanta giacenza interna del componente, nell'ubicazione interna della riga, è già impegnata dalle righe degli ordini di produzione elaborate prima di questa nel calcolo della fattibilità (Sequenza di calcolo minore), comprese le righe precedenti dello stesso componente nella stessa riga dell'ordine di produzione. Il drill-down mostra le righe componente che impegnano la giacenza: le quantità mostrate sono quelle degli ordini di produzione, non le quantità impegnate, quindi il loro totale può essere diverso da questo campo.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Int. Qty. Already Used (Base) - Property ToolTip</note>
         </trans-unit>
@@ -130,8 +178,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Int. Qty. Already Used (Base) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 4138788866 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies how much internal inventory of the component will be reserved to the production order.</source>
-          <target state="translated">Specifica quanta giacenza interna del componente sarà impegnata per l'ordine di produzione.</target>
+          <source>Specifies how much internal inventory of the component is reserved to the production order. For external operations it is the quantity not covered by the external inventory and by the material in transfer orders, so it has to be transferred to the subcontractor. The material still to be shipped in transfer orders from the internal location, to any destination, is not reserved even if it is still physically there, because it is already destined to another location (see the Outbound Transfers from Internal Location action).</source>
+          <target state="translated">Specifica quanta giacenza interna del componente è impegnata per l'ordine di produzione. Per le operazioni esterne è la quantità non coperta dalla giacenza esterna e dalla merce negli ordini di trasferimento, quindi da trasferire al terzista. La merce ancora da spedire negli ordini di trasferimento in uscita dall'ubicazione interna, verso qualsiasi destinazione, non viene impegnata anche se è ancora fisicamente presente, perché è già destinata a un'altra ubicazione (vedere l'azione Trasferimenti in uscita dall'ubicazione interna).</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Int. Reserved Quantity (Base) - Property ToolTip</note>
         </trans-unit>
@@ -142,8 +190,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Int. Reserved Quantity (Base) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 4045179927 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the available internal inventory of the component.</source>
-          <target state="translated">Specifica la giacenza interna disponibile per il componente.</target>
+          <source>Specifies the physical inventory of the component at the internal location.</source>
+          <target state="translated">Specifica la giacenza fisica del componente nell'ubicazione interna.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Internal Inventory - Property ToolTip</note>
         </trans-unit>
@@ -166,8 +214,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Internal Inventory Other Loc. - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 2432596142 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the internal location where the component inventory is available.</source>
-          <target state="translated">Specifica l'ubicazione interna in cui è disponibile la giacenza del componente.</target>
+          <source>Specifies the internal location where the component inventory is available. It is the location of the component, if it is an internal location (not a subcontracting, third party, excluded from MRP or in-transit location); otherwise it is the location of the production order line. If it is blank, neither the component nor the production order line has a location and the internal inventory is the inventory posted without a location.</source>
+          <target state="translated">Specifica l'ubicazione interna in cui è disponibile la giacenza del componente. È l'ubicazione del componente, se è un'ubicazione interna (non di conto lavoro, di terze parti, esclusa dall'MRP o di transito); altrimenti è l'ubicazione della riga dell'ordine di produzione. Se è vuota, né il componente né la riga dell'ordine di produzione hanno un'ubicazione e la giacenza interna è la giacenza registrata senza ubicazione.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Internal Location - Property ToolTip</note>
         </trans-unit>
@@ -214,8 +262,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Location Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 2320632194 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies whether there is no component inventory available to execute the production order.</source>
-          <target state="translated">Specifica se il componente non ha giacenza per giacenza disponibile per la realizzazione dell'ordine di produzione.</target>
+          <source>Specifies whether the component is not covered: nothing is reserved from the external inventory, the internal inventory or the material in transfer orders (for components with fixed quantity, the reserved quantities do not cover the whole remaining quantity). With Limit Reservation by Min. Comp. Avail. enabled, the field refers to the quantities that could be reserved before the limitation, so it shows the components that limit the production order line.</source>
+          <target state="translated">Specifica se il componente non è coperto: non è impegnato nulla dalla giacenza esterna, dalla giacenza interna o dalla merce negli ordini di trasferimento (per i componenti a quantità fissa, le quantità impegnate non coprono tutta la quantità rimanente). Con Limita impegno per disp. minima comp. attivo, il campo si riferisce alle quantità impegnabili prima della limitazione, quindi indica i componenti che limitano la riga dell'ordine di produzione.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Not Feasible - Property ToolTip</note>
         </trans-unit>
@@ -226,8 +274,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Not Feasible - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 2097040039 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies whether the component inventory is insufficient to complete the production order.</source>
-          <target state="translated">Specifica se la giacenza del componente è sufficiente per completare l'ordine di produzione.</target>
+          <source>Specifies whether the component is only partially covered: the external, internal and transfer order reserved quantities together are less than the remaining quantity. With Limit Reservation by Min. Comp. Avail. enabled, the field refers to the quantities that could be reserved before the limitation, so it shows the components that limit the production order line.</source>
+          <target state="translated">Specifica se il componente è coperto solo in parte: le quantità impegnate esterna, interna e da trasferimenti insieme sono inferiori alla quantità rimanente. Con Limita impegno per disp. minima comp. attivo, il campo si riferisce alle quantità impegnabili prima della limitazione, quindi indica i componenti che limitano la riga dell'ordine di produzione.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Partially Feasible - Property ToolTip</note>
         </trans-unit>
@@ -268,8 +316,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Prod. Order No. - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 2331568324 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the quantity of the component in transfer orders that have not yet been posted.</source>
-          <target state="translated">Specifica la quantità del componente negli ordini di trasferimento che devono ancora essere registrati.</target>
+          <source>Specifies the quantity of the component still to be shipped in the transfer orders to the subcontracting location, from any location. It is still physically at the location of departure: it is not external inventory, but it can cover the component as Reserved from Transfers.</source>
+          <target state="translated">Specifica la quantità del componente ancora da spedire negli ordini di trasferimento verso l'ubicazione del terzista, da qualsiasi ubicazione. È ancora fisicamente nell'ubicazione di partenza: non è giacenza esterna, ma può coprire il componente come Qtà. impegnata da trasferimenti.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Qty. in Transfer Order - Property ToolTip</note>
         </trans-unit>
@@ -279,9 +327,21 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Qty. in Transfer Order - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2077925582 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity of the component shipped and not yet received in the transfer orders to the subcontracting location, from any location. It is not available yet at the subcontractor: it is not external inventory, but it can cover the component as Reserved from Transfers.</source>
+          <target state="translated">Specifica la quantità del componente spedita e non ancora ricevuta negli ordini di trasferimento verso l'ubicazione del terzista, da qualsiasi ubicazione. Non è ancora disponibile presso il terzista: non è giacenza esterna, ma può coprire il componente come Qtà. impegnata da trasferimenti.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Qty. in Transit - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2077925582 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Qty. in Transit</source>
+          <target state="translated">Qtà. in transito</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Qty. in Transit - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1602216982 - Field 115150360 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the total remaining quantity of all components identical to the one on the line in all released production orders with the same location as indicated on the line.</source>
-          <target state="translated">Specifica la somma della quantità rimanente di tutti i componenti uguali a quello sulla riga in tutti gli ordini di produzione rilasciati con la stessa ubicazione indicata sulla riga.</target>
+          <source>Specifies the quantity of the component still to be consumed (remaining quantity) in all released production orders at the internal location of the line, that is the demand already certain on the internal inventory. Firm planned production orders are not included, even if they are included in the feasibility calculation. The field is for information only and is not used in the feasibility calculation.</source>
+          <target state="translated">Specifica la quantità del componente ancora da consumare (quantità rimanente) in tutti gli ordini di produzione rilasciati nell'ubicazione interna della riga, cioè il fabbisogno già certo sulla giacenza interna. Gli ordini di produzione confermati non sono compresi, anche se sono inclusi nel calcolo della fattibilità. Il campo è solo informativo e non viene usato nel calcolo della fattibilità.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Qty. on Int. Component Lines - Property ToolTip</note>
         </trans-unit>
@@ -302,6 +362,30 @@
           <target state="translated">Qtà. per unità di misura</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Qty. per Unit of Measure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2818721526 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the rounding precision of the base unit of measure of the component, used to round up the component quantity needed for the feasible quantity.</source>
+          <target state="translated">Specifica la precisione di arrotondamento dell'unità di misura base del componente, usata per arrotondare per eccesso la quantità del componente necessaria per la quantità fattibile.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Qty. Rounding Precision (Base) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2818721526 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Qty. Rounding Precision (Base)</source>
+          <target state="translated">Precisione arrotondamento qtà. (base)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Qty. Rounding Precision (Base) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2704404533 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity of the component required to produce the item in the production order, in the unit of measure of the production order component line.</source>
+          <target state="translated">Specifica la quantità del componente necessaria per produrre l'articolo nell'ordine di produzione, nell'unità di misura della riga componente dell'ordine di produzione.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2704404533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <target state="translated">Quantità</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Quantity - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 3179217921 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the quantity of the component required to produce the item in the production order.</source>
@@ -339,6 +423,30 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Remaining Qty. (Base) - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2367056265 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity of the component still to be consumed, in the unit of measure of the production order component line.</source>
+          <target state="translated">Specifica la quantità del componente ancora da consumare, nell'unità di misura della riga componente dell'ordine di produzione.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Remaining Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 2367056265 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remaining Quantity</source>
+          <target state="translated">Quantità rimanente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Remaining Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 324006978 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity of the component covered by material in transfer orders to the subcontractor not yet received (Qty. in Transfer Order and Qty. in Transit). It is reserved after the external inventory and before the internal inventory, in the order of the feasibility calculation, so the same material is not proposed again for a transfer. It is not linked to a specific transfer order.</source>
+          <target state="translated">Specifica la quantità del componente coperta dalla merce negli ordini di trasferimento verso il terzista non ancora ricevuta (Qtà. in ordine di trasferimento e Qtà. in transito). Viene impegnata dopo la giacenza esterna e prima della giacenza interna, nell'ordine del calcolo della fattibilità, così la stessa merce non viene proposta di nuovo per un trasferimento. Non è legata a uno specifico ordine di trasferimento.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Reserved from Transfers (Base) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1602216982 - Field 324006978 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reserved from Transfers (Base)</source>
+          <target state="translated">Qtà. impegnata da trasferimenti (base)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Reserved from Transfers (Base) - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1602216982 - Field 463590211 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the routing link code when you calculate the production order.</source>
           <target state="translated">Specifica il codice di collegamento tra ciclo e distinta base quando si calcola l'ordine di produzione.</target>
@@ -364,8 +472,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Status - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 28248793 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the total remaining quantity of all components identical to the one on the line in all released production orders with a location matching the subcontractor specified.</source>
-          <target state="translated">Specifica la somma della quantità rimanente di tutti i componenti uguali a quello sulla riga, in tutti gli ordini di produzione rilasciati con ubicazione uguale a quella del terzista indicato.</target>
+          <source>Specifies the quantity of the component still to be consumed (remaining quantity) in all released production orders at the subcontracting location of the subcontractor on the line, that is the demand already certain on the subcontractor inventory. Firm planned production orders are not included, even if they are included in the feasibility calculation. It is not calculated if the subcontractor has no subcontracting location. The field is for information only and is not used in the feasibility calculation.</source>
+          <target state="translated">Specifica la quantità del componente ancora da consumare (quantità rimanente) in tutti gli ordini di produzione rilasciati nell'ubicazione di conto lavoro del terzista della riga, cioè il fabbisogno già certo sulla giacenza del terzista. Gli ordini di produzione confermati non sono compresi, anche se sono inclusi nel calcolo della fattibilità. Non viene calcolata se il terzista non ha un'ubicazione di conto lavoro. Il campo è solo informativo e non viene usato nel calcolo della fattibilità.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Total Ext. Rem. Qty. (Base) - Property ToolTip</note>
         </trans-unit>
@@ -376,8 +484,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Total Ext. Rem. Qty. (Base) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1602216982 - Field 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies how each unit of the item is measured.</source>
-          <target state="translated">Specifica come ogni unità dell'articolo è misurata.</target>
+          <source>Specifies the unit of measure of the production order component line. The Quantity, Expected Quantity and Remaining Quantity fields are expressed in this unit, the quantities with (Base) in the name are expressed in the base unit of measure of the component.</source>
+          <target state="translated">Specifica l'unità di misura della riga componente dell'ordine di produzione. I campi Quantità, Quantità prevista e Quantità rimanente sono espressi in questa unità; le quantità con (base) nel nome sono espresse nell'unità di misura base del componente.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility 1 PTE - Field Unit of Measure Code - Property ToolTip</note>
         </trans-unit>
@@ -405,8 +513,56 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 411531942 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the base unit of measure of the item. The quantities with (Base) in the name are expressed in this unit.</source>
+          <target state="translated">Specifica l'unità di misura base dell'articolo. Le quantità con (base) nel nome sono espresse in questa unità.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Base Unit of Measure - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 411531942 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Base Unit of Measure</source>
+          <target state="translated">Unità di misura base</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Base Unit of Measure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 2845677074 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the order in which the line was processed in the feasibility calculation. Lines with a lower value reserve the component inventory first.</source>
+          <target state="translated">Specifica l'ordine in cui la riga è stata elaborata nel calcolo della fattibilità. Le righe con valore minore impegnano per prime la giacenza dei componenti.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Calculation Sequence - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 2845677074 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calculation Sequence</source>
+          <target state="translated">Sequenza di calcolo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Calculation Sequence - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 4035774208 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the line has, among its components, the component set in the page filter with a remaining quantity still to be consumed.</source>
+          <target state="translated">Specifica se la riga ha, tra i suoi componenti, il componente impostato nel filtro della pagina con una quantità rimanente ancora da consumare.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Component Filter Match - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 4035774208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Component Filter Match</source>
+          <target state="translated">Corrispondenza filtro componente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Component Filter Match - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 1171137197 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the customer name for whom the production order was created. If the field is blank, the order was not created for a sales order.</source>
+          <target state="translated">Specifica il nome del cliente per cui è stato creato l'ordine di produzione. Se il campo è vuoto, l'ordine non è stato creato per un ordine di vendita.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Customer Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 1171137197 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Name</source>
+          <target state="translated">Nome cliente</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Customer Name - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1147898093 - Field 4190130733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the customer for whom the production order was created. If the field is blank, the order was not created for a sales order.</source>
+          <source>Specifies the customer no. for whom the production order was created. If the field is blank, the order was not created for a sales order.</source>
           <target state="translated">Specifica per quale cliente è stato creato l'ordine di produzione. Se il campo è vuoto, l'ordine di produzione non è stato creato per una vendita.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Customer No. - Property ToolTip</note>
@@ -454,8 +610,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Ending Time - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1147898093 - Field 2018808501 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the quantity of the item that can be produced externally in the production order, based on the external inventory of the components.</source>
-          <target state="translated">Specifica la quantità dell'articolo nell'ordine di produzione che può essere realizzata esternamente, in base alla giacenza esterna dei componenti.</target>
+          <source>Specifies the quantity of the item that can be produced externally now in the production order, based on the external inventory of the components physically at the subcontractor (material in transfer orders not yet received is not included). It is rounded down to the rounding precision of the base unit of measure of the item, except on the lines with the Pending Consumption Only field selected.</source>
+          <target state="translated">Specifica la quantità dell'articolo che può essere prodotta esternamente adesso nell'ordine di produzione, in base alla giacenza esterna dei componenti fisicamente presente presso il terzista (la merce negli ordini di trasferimento non ancora ricevuta non è compresa). È arrotondata per difetto alla precisione di arrotondamento dell'unità di misura base dell'articolo, tranne sulle righe con il campo Solo consumi da registrare selezionato.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Ext. Feasible Quantity (Base) - Property ToolTip</note>
         </trans-unit>
@@ -464,6 +620,18 @@
           <target state="translated">Qtà. esterna fattibile (base)</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Ext. Feasible Quantity (Base) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 2326503022 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the internal line number. It is not the production order line number, which is in the Prod. Order Line No. field: it is the progressive number of the line in the feasibility calculation, unique for each line (a production order line is split into several lines, one for each routing operation).</source>
+          <target state="translated">Specifica il numero di riga interno. Non è il numero di riga dell'ordine di produzione, che si trova nel campo Nr. riga ordine produzione: è il numero progressivo della riga nel calcolo della fattibilità, univoco per ogni riga (una riga dell'ordine di produzione viene suddivisa in più righe, una per ogni operazione del ciclo).</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Feasibility Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 2326503022 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Feasibility Line No.</source>
+          <target state="translated">Nr. riga fattibilità</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Feasibility Line No. - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1147898093 - Field 1116500020 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies whether the production order can be fully produced.</source>
@@ -478,8 +646,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Full Feasible - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1147898093 - Field 579339060 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies whether the production order can be fully produced externally.</source>
-          <target state="translated">Specifica se l'ordine di produzione è completamente fattibile esternamente.</target>
+          <source>Specifies whether the production order can be fully produced externally now, with the component inventory physically at the subcontractor.</source>
+          <target state="translated">Specifica se l'ordine di produzione può essere prodotto completamente all'esterno adesso, con la giacenza dei componenti fisicamente presente presso il terzista.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Full Feasible Externally - Property ToolTip</note>
         </trans-unit>
@@ -490,8 +658,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Full Feasible Externally - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1147898093 - Field 1930285237 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies whether the production order can be fully produced with transfer order.</source>
-          <target state="translated">Specifica se l'ordine di produzione è completamente fattibile con un ordine di trasferimento.</target>
+          <source>Specifies whether the production order can be fully produced externally with the material in transfer orders not yet received and, if needed, with a new transfer order of internal inventory.</source>
+          <target state="translated">Specifica se l'ordine di produzione può essere prodotto completamente all'esterno con la merce negli ordini di trasferimento non ancora ricevuta e, se necessario, con un nuovo ordine di trasferimento della giacenza interna.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Full Feasible Transfer - Property ToolTip</note>
         </trans-unit>
@@ -501,9 +669,21 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Full Feasible Transfer - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 3798337565 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the additional quantity of the item that can be produced externally when the material in transfer orders to the subcontractor (to be shipped or in transit) is received. It is included in the Feasible Quantity With Transfer.</source>
+          <target state="translated">Specifica la quantità aggiuntiva dell'articolo che potrà essere prodotta all'esterno quando verrà ricevuta la merce negli ordini di trasferimento verso il terzista (da spedire o in transito). È compresa nella Quantità fattibile con trasferimento.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Incoming Feasible Qty. (Base) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 3798337565 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Incoming Feasible Qty. (Base)</source>
+          <target state="translated">Qtà. fattibile in arrivo (base)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Incoming Feasible Qty. (Base) - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1147898093 - Field 4111378299 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the quantity of the item that can be produced internally in the production order, based on the internal inventory of the components.</source>
-          <target state="translated">Specifica la quantità dell'articolo nell'ordine di produzione che può essere realizzata internamente, in base alla giacenza interna dei componenti.</target>
+          <source>Specifies the quantity of the item that can be produced internally in the production order, based on the internal inventory of the components. It is rounded down to the rounding precision of the base unit of measure of the item, except on the lines with the Pending Consumption Only field selected.</source>
+          <target state="translated">Specifica la quantità dell'articolo che può essere prodotta internamente nell'ordine di produzione, in base alla giacenza interna dei componenti. È arrotondata per difetto alla precisione di arrotondamento dell'unità di misura base dell'articolo, tranne sulle righe con il campo Solo consumi da registrare selezionato.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Int. Feasible Quantity (Base) - Property ToolTip</note>
         </trans-unit>
@@ -537,18 +717,6 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Item No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 3320823955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the line number of the production order.</source>
-          <target state="translated">Specifica il numero della riga dell'ordine di produzione.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Line No. - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Line No.</source>
-          <target state="translated">Nr. riga</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Line No. - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Table 1147898093 - Field 2161572060 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the location code to which you want to post the finished product from this production order.</source>
           <target state="translated">Specifica il codice ubicazione in cui gli articoli prodotti devono essere archiviati.</target>
@@ -562,8 +730,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Location Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1147898093 - Field 974043099 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the finished quantity for the routing operation specified on the line.</source>
-          <target state="translated">Specifica la quantità finita per l'operazione del ciclo specificata sulla riga</target>
+          <source>Specifies the finished quantity for the routing operation specified on the line. If it is negative (more output reversed than posted), it is highlighted and it is considered as 0 in the feasibility calculation.</source>
+          <target state="translated">Specifica la quantità finita per l'operazione del ciclo specificata sulla riga. Se è negativa (output stornato oltre quello registrato), viene evidenziata e nel calcolo della fattibilità viene considerata 0.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Operation Finished Qty. (Base) - Property ToolTip</note>
         </trans-unit>
@@ -573,9 +741,21 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Operation Finished Qty. (Base) - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 3162383302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the routing operation whose components are shown on the line. If blank, the line contains the components without a routing link code: they are not linked to an operation, they are consumed at production order level (at release if forward flushed, when the order is finished if backward flushed, or manually) and always from the internal location. The quantities of this line are those of the production order line.</source>
+          <target state="translated">Specifica l'operazione del ciclo i cui componenti sono mostrati sulla riga. Se è vuoto, la riga contiene i componenti senza codice di collegamento tra ciclo e distinta base: non sono legati a un'operazione, vengono consumati a livello di ordine di produzione (al rilascio con il prelievo Avanti, alla chiusura dell'ordine con il prelievo Indietro, oppure manualmente) e sempre dall'ubicazione interna. Le quantità di questa riga sono quelle della riga dell'ordine di produzione.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Operation No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 3162383302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operation No.</source>
+          <target state="translated">Nr. operazione</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Operation No. - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1147898093 - Field 566376902 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the quantity to produce for the routing operation specified on the line.</source>
-          <target state="translated">Specifica la quantità da produrre per l'operazione del ciclo specificata sulla riga.</target>
+          <source>Specifies the quantity to produce for the routing operation specified on the line. It is the quantity (base) of the production order line: the scrap is already included in the expected quantity of the components.</source>
+          <target state="translated">Specifica la quantità da produrre per l'operazione del ciclo indicata sulla riga. È la quantità (base) della riga dell'ordine di produzione: lo scarto è già compreso nella quantità prevista dei componenti.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Operation Quantity (Base) - Property ToolTip</note>
         </trans-unit>
@@ -586,8 +766,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Operation Quantity (Base) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1147898093 - Field 1346361361 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the remaining quantity for the routing operation specified on the line.</source>
-          <target state="translated">Specifica la quantità rimanente per l'operazione del ciclo specificata sulla riga.</target>
+          <source>Specifies the remaining quantity for the routing operation specified on the line. If the expected output has already been posted (the operation has produced the quantity of the production order line but is not finished, or the production order line has posted all its output but the production order is not finished) and the components still have a quantity to consume, it is the quantity equivalent to the material still to be consumed and the Pending Consumption Only field is selected. In this case the quantity is not rounded and can have decimals, because it is calculated from the remaining quantity of the components. A negative finished quantity is considered as 0, so the remaining quantity never exceeds the operation quantity.</source>
+          <target state="translated">Specifica la quantità rimanente per l'operazione del ciclo indicata sulla riga. Se l'output previsto è già stato registrato (l'operazione ha prodotto la quantità della riga dell'ordine di produzione ma non è terminata, oppure la riga dell'ordine di produzione ha registrato tutto il suo output ma l'ordine non è terminato) e i componenti hanno ancora quantità da consumare, è la quantità equivalente al materiale ancora da consumare e il campo Solo consumi da registrare è selezionato. In questo caso la quantità non è arrotondata e può avere decimali, perché è calcolata dalla quantità rimanente dei componenti. Una quantità finita negativa viene considerata 0, quindi la quantità rimanente non supera mai la quantità dell'operazione.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Operation Rem. Qty. (Base) - Property ToolTip</note>
         </trans-unit>
@@ -621,11 +801,35 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Partially Feasible - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 3322411066 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies that the expected output has already been posted, but some components still have a quantity to consume, for example manual consumptions not yet posted or components without routing link code with backward flushing, which are consumed when the production order is finished. The line shows whether the inventory is enough for these consumptions and reserves it, so that it is not proposed to the next production orders. The remaining quantity of the line is the quantity equivalent to the material still to be consumed.</source>
+          <target state="translated">Specifica che l'output previsto è già stato registrato, ma alcuni componenti hanno ancora quantità da consumare, ad esempio consumi manuali non ancora registrati o componenti senza codice di collegamento tra ciclo e distinta base con prelievo Indietro, che vengono consumati alla chiusura dell'ordine di produzione. La riga indica se la giacenza è sufficiente per questi consumi e la impegna, così non viene proposta agli ordini di produzione successivi. La quantità rimanente della riga è la quantità equivalente al materiale ancora da consumare.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Pending Consumption Only - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 3322411066 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending Consumption Only</source>
+          <target state="translated">Solo consumi da registrare</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Pending Consumption Only - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1147898093 - Field 1300957126 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Planning Group</source>
           <target state="translated">Gruppo pianificazione</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Planning Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 2138704244 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the line number of the production order.</source>
+          <target state="translated">Specifica il numero di riga dell'ordine di produzione.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Prod. Order Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 2138704244 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prod. Order Line No.</source>
+          <target state="translated">Nr. riga ordine produzione</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Prod. Order Line No. - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1147898093 - Field 851830778 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the number of the production order.</source>
@@ -639,53 +843,17 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Prod. Order No. - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 1782476936 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the purchase order line no. linked to the production order.</source>
-          <target state="translated">Specifica il nr. della riga dell'ordine di acquisto collegata all'ordine di produzione.</target>
+        <trans-unit id="Table 1147898093 - Field 2818721526 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the rounding precision of the base unit of measure of the item, used to round down the feasible quantities. It is 0 (no rounding) on the lines with the Pending Consumption Only field selected.</source>
+          <target state="translated">Specifica la precisione di arrotondamento dell'unità di misura base dell'articolo, usata per arrotondare per difetto le quantità fattibili. È 0 (nessun arrotondamento) sulle righe con il campo Solo consumi da registrare selezionato.</target>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Purchase Order Line No. - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Qty. Rounding Precision (Base) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 1782476936 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Purchase Order Line No.</source>
-          <target state="translated">Nr. riga ordine di acquisto</target>
+        <trans-unit id="Table 1147898093 - Field 2818721526 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Qty. Rounding Precision (Base)</source>
+          <target state="translated">Precisione arrotondamento qtà. (base)</target>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Purchase Order Line No. - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 2877945414 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the purchase order no. linked to the production order.</source>
-          <target state="translated">Specifica il nr. dell'ordine di acquisto collegato all'ordine di produzione.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Purchase Order No. - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 2877945414 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Purchase Order No.</source>
-          <target state="translated">Nr. ordine di acquisto</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Purchase Order No. - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 3254456809 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the sales order line no. linked to the production order.</source>
-          <target state="translated">Specifica il nr. della riga dell'ordine di vendita collegato all'ordine di produzione.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Sales Order Line No. - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 3254456809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Sales Order Line No.</source>
-          <target state="translated">Nr. riga ordine di vendita</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Sales Order Line No. - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 1475490283 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the sales order no. linked to the production order.</source>
-          <target state="translated">Specifica il nr. dell'ordine di vendita collegato all'ordine di produzione.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Sales Order No. - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 1475490283 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Sales Order No.</source>
-          <target state="translated">Nr. ordine di vendita</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Sales Order No. - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Qty. Rounding Precision (Base) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1147898093 - Field 662368029 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the standard task.</source>
@@ -735,6 +903,12 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Status - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 3251638970 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the subcontracting location of the vendor linked to the subcontractor work center. If the operation is external and this field is blank, the vendor has no subcontracting location: the external inventory of the components is not calculated and no feasible quantity with transfer is proposed.</source>
+          <target state="translated">Specifica l'ubicazione di conto lavoro del fornitore collegato al centro di lavoro del terzista. Se l'operazione è esterna e il campo è vuoto, il fornitore non ha un'ubicazione di conto lavoro: la giacenza esterna dei componenti non viene calcolata e non viene proposta alcuna quantità fattibile con trasferimento.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Subcontracting Location Code - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Table 1147898093 - Field 3251638970 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Subcontracting Location Code</source>
           <target state="translated">Cod. ubicazione terzista</target>
@@ -753,21 +927,9 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Subcontractor Name - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 3575170119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the total quantity of the item that can be produced in the production order, regardless of whether it is manufactured internally or externally.</source>
-          <target state="translated">Specifica la quantità totale dell'articolo producibile nell'ordine di produzione, indipendentemente dal fatto che venga realizzata internamente o esternamente.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Tot. Feasible Quantity (Base) - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Table 1147898093 - Field 3575170119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Tot. Feasible Quantity (Base)</source>
-          <target state="translated">Quantità tot. fattibile (base)</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Tot. Feasible Quantity (Base) - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Table 1147898093 - Field 1791766669 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the quantity that can be produced by creating a transfer order from internal location to external location.</source>
-          <target state="translated">Specifica la quantità che può essere prodotta creando un ordine di trasferimento dall'ubicazione interna a quella esterna.</target>
+          <source>Specifies the quantity that can be produced externally including the material in transfer orders to the subcontractor not yet received and the internal inventory to be transferred with a new transfer order. It is not calculated if the subcontractor has no subcontracting location.</source>
+          <target state="translated">Specifica la quantità che può essere prodotta all'esterno comprendendo la merce negli ordini di trasferimento verso il terzista non ancora ricevuta e la giacenza interna da trasferire con un nuovo ordine di trasferimento. Non viene calcolata se il terzista non ha un'ubicazione di conto lavoro.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field TS Feasible Quantity (Base) - Property ToolTip</note>
         </trans-unit>
@@ -778,8 +940,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field TS Feasible Quantity (Base) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1147898093 - Field 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the base unit used to measure the item.</source>
-          <target state="translated">Specifica l'unità base usata per misurare l'articolo.</target>
+          <source>Specifies the unit of measure of the production order line. The quantities of the page are not expressed in this unit, but in the base unit of measure of the item.</source>
+          <target state="translated">Specifica l'unità di misura della riga dell'ordine di produzione. Le quantità della pagina non sono espresse in questa unità, ma nell'unità di misura base dell'articolo.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Unit of Measure Code - Property ToolTip</note>
         </trans-unit>
@@ -801,17 +963,29 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Variant Code - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 4062241652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies that at least one component of the line is covered by material in transfer orders to the subcontractor not yet received (to be shipped or in transit): the line is waiting for the transfer. When the material is received, it becomes external inventory and the field is cleared at the next calculation.</source>
+          <target state="translated">Specifica che almeno un componente della riga è coperto da merce negli ordini di trasferimento verso il terzista non ancora ricevuta (da spedire o in transito): la riga è in attesa del trasferimento. Quando la merce viene ricevuta diventa giacenza esterna e il campo viene deselezionato al calcolo successivo.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Waiting for Transfers - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1147898093 - Field 4062241652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waiting for Transfers</source>
+          <target state="translated">In attesa di trasferimenti</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Prod. Order Feasibility PTE - Field Waiting for Transfers - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 851703883 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Prod. Orders Feasibility 1</source>
           <target state="translated">Fattibilità ordini produzione 1</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 851703883 - Method 3175418866 - NamedType 3883739367" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Order to post</source>
-          <target state="translated">Ordine da registrare</target>
+        <trans-unit id="Page 851703883 - Method 2593479308 - NamedType 1034760574" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No production orders were found that reserve the inventory of component %1 before production order %2.</source>
+          <target state="translated">Non sono stati trovati ordini di produzione che impegnano la giacenza del componente %1 prima dell'ordine di produzione %2.</target>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Method F_DrillDownInventory - NamedType L_NotPostedLbl</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Method F_DrillDownProdOrderComponentsReservingInventory - NamedType L_NoProdOrderFoundMsg</note>
         </trans-unit>
         <trans-unit id="Page 851703883 - Action 2336152139 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Availability</source>
@@ -843,6 +1017,36 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Action ItemCard - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 851703883 - Action 1658609112 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Outbound Transfers</source>
+          <target state="translated">Trasferimenti in uscita</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Action OutboundTransfers - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 851703883 - Action 3232745032 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows the lines of the transfer orders from the subcontracting location of the line, to any destination, with a quantity of the component still to be shipped. This material is still in the external inventory, but it is not reserved for the production orders because it is already destined to another location.</source>
+          <target state="translated">Mostra le righe degli ordini di trasferimento in uscita dall'ubicazione di conto lavoro della riga, verso qualsiasi destinazione, con quantità del componente ancora da spedire. Questa merce è ancora nella giacenza esterna, ma non viene impegnata per gli ordini di produzione perché è già destinata a un'altra ubicazione.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Action OutboundTransfersExternalLocation - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 851703883 - Action 3232745032 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Outbound Transfers from Subcontractor</source>
+          <target state="translated">Trasferimenti in uscita dal terzista</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Action OutboundTransfersExternalLocation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 851703883 - Action 3431170626 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows the lines of the transfer orders from the internal location of the line, to any destination, with a quantity of the component still to be shipped. This material is still in the internal inventory, but it is not reserved for the production orders because it is already destined to another location.</source>
+          <target state="translated">Mostra le righe degli ordini di trasferimento in uscita dall'ubicazione interna della riga, verso qualsiasi destinazione, con quantità del componente ancora da spedire. Questa merce è ancora nella giacenza interna, ma non viene impegnata per gli ordini di produzione perché è già destinata a un'altra ubicazione.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Action OutboundTransfersInternalLocation - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 851703883 - Action 3431170626 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Outbound Transfers from Internal Location</source>
+          <target state="translated">Trasferimenti in uscita dall'ubicazione interna</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Action OutboundTransfersInternalLocation - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 851703883 - Action 2333914252 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>View All Components</source>
           <target state="translated">Visualizza tutti i componenti</target>
@@ -856,8 +1060,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Action ViewNotFullyFeasibleComponents - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 851703883 - Action 11166687 - Method 1377591017 - NamedType 1120690089" size-unit="char" translate="yes" xml:space="preserve">
-          <source>All components for production order %1 are fully feasible.</source>
-          <target state="translated">Tutti i componenti per l'ordine di produzione %1 sono completamente fattibili.</target>
+          <source>All components of all production orders are fully feasible.</source>
+          <target state="translated">Tutti i componenti di tutti gli ordini di produzione sono completamente fattibili.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 1 PTE - Action ViewNotFullyFeasibleComponents - Method OnAction - NamedType L_AllComponentFeasibleMsg</note>
         </trans-unit>
@@ -879,17 +1083,11 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Ending Date - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 2107022246 - Control 3509738032 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Feasible Quantity (Base)</source>
-          <target state="translated">Quantità fattibile (base)</target>
+        <trans-unit id="Page 2107022246 - Control 1116500020 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Full Feasible</source>
+          <target state="translated">Completamente fattibile</target>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Feasible Quantity (Base) - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2107022246 - Control 708205856 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Finished Qty. (Base)</source>
-          <target state="translated">Qtà. finita (base)</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Finished Qty. (Base) - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Full Feasible - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2107022246 - Control 2842094365 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item Description</source>
@@ -903,23 +1101,17 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Item No. - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 2107022246 - Control 3162383302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operation No.</source>
+          <target state="translated">Nr. operazione</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Operation No. - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 2107022246 - Control 1300957126 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Planning Group</source>
           <target state="translated">Gruppo pianificazione</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Planning Group - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2107022246 - Control 3179217921 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Quantity (Base)</source>
-          <target state="translated">Quantità (base)</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Quantity (Base) - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2107022246 - Control 3246430406 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Remaining Qty. (Base)</source>
-          <target state="translated">Qtà. rimanente (base)</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Remaining Qty. (Base) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2107022246 - Control 2661129652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Subcontractor</source>
@@ -938,12 +1130,6 @@
           <target state="translated">Nome terzista</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Subcontractor Name - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2107022246 - Control 2385270358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Unit of Measure Code</source>
-          <target state="translated">Cod. unità di misura</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility 2 PTE - Control Unit of Measure Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2107022246 - Control 3450651614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Variant Code</source>
@@ -1042,8 +1228,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Method F_DoCheckForTransferLine - NamedType L_NoSubcontractorErr</note>
         </trans-unit>
         <trans-unit id="Page 3691063044 - Method 1028013446 - NamedType 902377743" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No transfer is required for component %1, as the external inventory covers the required quantity.</source>
-          <target state="translated">Non è necessario alcun trasferimento per il componente %1 in quanto la giacenza esterna copre la quantità richiesta.</target>
+          <source>No transfer is required for component %1, as the external inventory and the material already in transfer orders to the subcontractor cover the required quantity.</source>
+          <target state="translated">Non è necessario alcun trasferimento per il componente %1, perché la giacenza esterna e la merce già negli ordini di trasferimento verso il terzista coprono la quantità richiesta.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Method F_DoCheckForTransferLine - NamedType L_NoTransferRequiredErr</note>
         </trans-unit>
@@ -1053,29 +1239,17 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Method F_ReloadPageToApplyOption - NamedType L_ReloadToApplyOptionConfirm</note>
         </trans-unit>
-        <trans-unit id="Page 3691063044 - Control 3581107662 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Prod. Orders With Component</source>
-          <target state="translated">Ordini di prod. con componente</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control ComponentOrders - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 3691063044 - Control 236920392 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Page 3691063044 - Control 3031916485 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Prod. Order Components</source>
           <target state="translated">Componenti ordine produzione</target>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control Components - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control ComponentsPart - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 3691063044 - Control 4085727052 - Method 2126772001 - NamedType 863609681" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Unable to proceed with the modification of the due date. Production order %1 %2 does not exist.</source>
-          <target state="translated">Impossibile procedere con la modifica della data di scadenza. Ordine di produzione %1 %2 non esiste.</target>
+        <trans-unit id="Page 3691063044 - Control 917197755 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prod. Orders With Component</source>
+          <target state="translated">Ordini produzione con componente</target>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control Due Date - Method OnValidate - NamedType L_ProdOrderNotExistErr</note>
-        </trans-unit>
-        <trans-unit id="Page 3691063044 - Control 4085727052 - Method 2126772001 - NamedType 162878434" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The page must be reloaded to recalculate the feasibility of production orders. Alternatively, you can do this later, but component inventory commitments may be inaccurate and most of the page's functionality will be disabled. Do you want to continue?</source>
-          <target state="translated">È necessario ricaricare la pagina per ricalcolare la fattibilità degli ordini di produzione. In alternativa, puoi farlo in un secondo momento, ma gli impegni sulle giacenze dei componenti potrebbero non essere corretti e la maggior parte delle funzionalità della pagina saranno disattivate. Vuoi continuare?</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control Due Date - Method OnValidate - NamedType L_ReloadToDueDateChangesConfirm</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control ConflictPart - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3691063044 - Control 2128237568 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Filters</source>
@@ -1154,6 +1328,24 @@
           <target state="translated">Includi ordini di prod. confermati</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control IncludeFirmPlanned - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3691063044 - Control 876999454 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prod. Order Lines</source>
+          <target state="translated">Righe ordine produzione</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control ProdOrderLines - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3691063044 - Control 4085727052 - Method 2126772001 - NamedType 863609681" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unable to proceed with the modification of the due date. Production order %1 %2 does not exist.</source>
+          <target state="translated">Impossibile procedere con la modifica della data di scadenza. Ordine di produzione %1 %2 non esiste.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control Due Date - Method OnValidate - NamedType L_ProdOrderNotExistErr</note>
+        </trans-unit>
+        <trans-unit id="Page 3691063044 - Control 4085727052 - Method 2126772001 - NamedType 162878434" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The page must be reloaded to recalculate the feasibility of production orders. Alternatively, you can do this later, but component inventory commitments may be inaccurate and most of the page's functionality will be disabled. Do you want to continue?</source>
+          <target state="translated">È necessario ricaricare la pagina per ricalcolare la fattibilità degli ordini di produzione. In alternativa, puoi farlo in un secondo momento, ma gli impegni sulle giacenze dei componenti potrebbero non essere corretti e la maggior parte delle funzionalità della pagina saranno disattivate. Vuoi continuare?</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prod. Orders Feasibility PTE - Control Due Date - Method OnValidate - NamedType L_ReloadToDueDateChangesConfirm</note>
         </trans-unit>
         <trans-unit id="Page 3691063044 - Action 2336152139 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Allows you to view the availability of the item produced by the production order.</source>
